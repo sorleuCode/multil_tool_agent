@@ -1,0 +1,35 @@
+File processing libraries not available. Install with: pip install PyPDF2 python-docx beautifulsoup4
+/workspace/advanced_agent.py:49: RuntimeWarning: This package (`duckduckgo_search`) has been renamed to `ddgs`! Use `pip install ddgs` instead.
+  self.ddgs = DDGS()
+Testing Improved Advanced Agent:
+
+1. Q: What is the capital of France?
+Processing question: What is the capital of France?...
+Classified as: factual
+Handling factual question...
+   A: France, officially the French Republic, is a country primarily located in Western Europe. Its overseas regions and territories include French Guiana in South America, Saint Pierre and Miquelon in the North Atlantic, the French West Indies, and many islands in Oceania and the Indian Ocean, giving it the largest discontiguous exclusive economic zone in the world. Metropolitan France shares borders with Belgium and Luxembourg to the north; Germany to the northeast; Switzerland to the east; Italy and Monaco to the southeast; Andorra and Spain to the south; and a maritime border with the United Kingdom to the northwest.
+
+2. Q: Calculate 15 + 27 * 3
+Processing question: Calculate 15 + 27 * 3...
+Classified as: mathematical
+Handling mathematical question...
+   A: 96
+
+3. Q: Who wrote Romeo and Juliet?
+Processing question: Who wrote Romeo and Juliet?...
+Classified as: factual
+Handling factual question...
+   A: A home, or domicile, is a space used as a permanent or semi-permanent residence for one or more human occupants, and sometimes various companion animals. Homes provide sheltered spaces, for instance rooms, where domestic activity can be performed such as sleeping, preparing food, eating and hygiene as well as providing spaces for work and leisure such as remote working, studying and playing.
+Physical forms of homes can be static such as a house or an apartment, mobile such as a houseboat, trailer or yurt or digital such as virtual space.
+
+4. Q: What is the square root of 144?
+Processing question: What is the square root of 144?...
+Classified as: factual
+Handling factual question...
+   A: I couldn't find specific information about this topic. Please try rephrasing the question.
+
+5. Q: What is the population of Tokyo?
+Processing question: What is the population of Tokyo?...
+Classified as: factual
+Handling factual question...
+   A: Tokyo, officially the Tokyo Metropolis, is the capital and most populous city in Japan. With a population of over 14 million in the city proper in 2023, it is one of the most populous urban areas in the world. The Greater Tokyo Area, which includes Tokyo and parts of six neighboring prefectures, is the most populous metropolitan area in the world, with 41 million residents as of 2024.

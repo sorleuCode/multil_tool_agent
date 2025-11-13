@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "<string>", line 2, in <module>
+  File "/workspace/advanced_agent.py", line 4, in <module>
+    import requests
+ModuleNotFoundError: No module named 'requests'

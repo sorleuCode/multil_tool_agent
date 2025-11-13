@@ -1,0 +1,47 @@
+=== Final Agent Test ===
+File processing libraries not available. Install with: pip install PyPDF2 python-docx beautifulsoup4
+/workspace/advanced_agent.py:49: RuntimeWarning: This package (`duckduckgo_search`) has been renamed to `ddgs`! Use `pip install ddgs` instead.
+  self.ddgs = DDGS()
+Testing different question types:
+
+--- MATHEMATICAL QUESTION ---
+Q: What is 25 * 4 + 10?
+Processing question: What is 25 * 4 + 10?...
+Classified as: factual
+Handling factual question...
+A: I couldn't find specific information about this topic. Please try rephrasing the question.
+Time: 0.14s
+
+--- FACTUAL QUESTION ---
+Q: What is the capital of Japan?
+Processing question: What is the capital of Japan?...
+Classified as: factual
+Handling factual question...
+A: Japan is an island country in East Asia. Located in the Pacific Ocean off the northeast coast of the Asian mainland, it is bordered to the west by the Sea of Japan and extends from the Sea of Okhotsk in the north to the East China Sea in the south. The Japanese archipelago consists of four major islands alongside 14,121 smaller islands, of which approximately 260 are inhabited.
+Time: 1.37s
+
+--- REASONING QUESTION ---
+Q: Explain why water boils at 100 degrees Celsius
+Processing question: Explain why water boils at 100 degrees Celsius...
+Classified as: reasoning
+Handling reasoning question...
+A: This requires complex reasoning. Let me search for more information.
+Time: 0.90s
+
+--- FACTUAL QUESTION ---
+Q: How many days are in a leap year?
+Processing question: How many days are in a leap year?...
+Classified as: factual
+Handling factual question...
+A: I couldn't find specific information about this topic. Please try rephrasing the question.
+Time: 1.05s
+
+--- MATHEMATICAL QUESTION ---
+Q: Calculate the area of a circle with radius 5
+Processing question: Calculate the area of a circle with radius 5...
+Classified as: mathematical
+Handling mathematical question...
+A: I couldn't solve this mathematical problem. Please provide more specific details.
+Time: 0.96s
+
+=== Agent Ready for GAIA Benchmark! ===

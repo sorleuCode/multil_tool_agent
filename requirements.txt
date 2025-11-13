@@ -1,0 +1,10 @@
+gradio
+requests
+pandas
+numpy
+duckduckgo-search
+wikipedia
+PyPDF2
+python-docx
+beautifulsoup4
+sympy

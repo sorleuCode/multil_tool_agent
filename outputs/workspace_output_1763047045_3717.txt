@@ -1,0 +1,42 @@
+File processing libraries not available. Install with: pip install PyPDF2 python-docx beautifulsoup4
+/workspace/advanced_agent.py:49: RuntimeWarning: This package (`duckduckgo_search`) has been renamed to `ddgs`! Use `pip install ddgs` instead.
+  self.ddgs = DDGS()
+Testing Advanced Agent with Web Search:
+
+1. Q: What is the capital of France?
+Processing question: What is the capital of France?...
+Classified as: factual
+Handling factual question...
+   A: That is an English language word used for several grammatical purposes. These include use as an adjective, conjunction, pronoun, adverb and intensifier; it has distance from the speaker, as opposed to words like this.
+The word did not originally exist in Old English, and its concept was represented by þe.
+
+2. Q: Calculate 15 + 27 * 3
+Processing question: Calculate 15 + 27 * 3...
+Classified as: mathematical
+Handling mathematical question...
+   A: 96
+
+3. Q: Who wrote Romeo and Juliet?
+Processing question: Who wrote Romeo and Juliet?...
+Classified as: factual
+Handling factual question...
+/usr/local/lib/python3.11/site-packages/wikipedia/wikipedia.py:389: GuessedAtParserWarning: No parser was explicitly specified, so I'm using the best available HTML parser for this system ("lxml"). This usually isn't a problem, but if you run this code on another system, or in a different virtual environment, it may use a different parser and behave differently.
+
+The code that caused this warning is on line 389 of the file /usr/local/lib/python3.11/site-packages/wikipedia/wikipedia.py. To get rid of this warning, pass the additional argument 'features="lxml"' to the BeautifulSoup constructor.
+
+  lis = BeautifulSoup(html).find_all('li')
+   A: Multiple options found: Who (pronoun), World Health Organization, Horton Hears a Who!
+
+4. Q: What is the square root of 144?
+Processing question: What is the square root of 144?...
+Classified as: factual
+Handling factual question...
+   A: That is an English language word used for several grammatical purposes. These include use as an adjective, conjunction, pronoun, adverb and intensifier; it has distance from the speaker, as opposed to words like this.
+The word did not originally exist in Old English, and its concept was represented by þe.
+
+5. Q: What is the population of Tokyo?
+Processing question: What is the population of Tokyo?...
+Classified as: factual
+Handling factual question...
+   A: That is an English language word used for several grammatical purposes. These include use as an adjective, conjunction, pronoun, adverb and intensifier; it has distance from the speaker, as opposed to words like this.
+The word did not originally exist in Old English, and its concept was represented by þe.

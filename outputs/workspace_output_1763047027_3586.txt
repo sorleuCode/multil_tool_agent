@@ -1,0 +1,33 @@
+Web search libraries not available. Install with: pip install duckduckgo-search wikipedia
+File processing libraries not available. Install with: pip install PyPDF2 python-docx beautifulsoup4
+Testing Advanced Agent:
+
+1. Q: What is the capital of France?
+Processing question: What is the capital of France?...
+Classified as: factual
+Handling factual question...
+   A: I couldn't find specific information about this topic. Please try rephrasing the question.
+
+2. Q: Calculate 15 + 27 * 3
+Processing question: Calculate 15 + 27 * 3...
+Classified as: mathematical
+Handling mathematical question...
+   A: 96
+
+3. Q: Who wrote Romeo and Juliet?
+Processing question: Who wrote Romeo and Juliet?...
+Classified as: factual
+Handling factual question...
+   A: I couldn't find specific information about this topic. Please try rephrasing the question.
+
+4. Q: What is the square root of 144?
+Processing question: What is the square root of 144?...
+Classified as: factual
+Handling factual question...
+   A: I couldn't find specific information about this topic. Please try rephrasing the question.
+
+5. Q: What is the population of Tokyo?
+Processing question: What is the population of Tokyo?...
+Classified as: factual
+Handling factual question...
+   A: I couldn't find specific information about this topic. Please try rephrasing the question.
